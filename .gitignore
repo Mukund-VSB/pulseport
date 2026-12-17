@@ -1,0 +1,4 @@
+__pycache__/
+monitor_data.json
+monitor_data.tmp
+*.csv
